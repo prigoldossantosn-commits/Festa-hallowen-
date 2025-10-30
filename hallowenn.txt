@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Halloween na Casa da Thaise</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      font-family: 'Creepster', cursive, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    @import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 4rem;
+      text-shadow: 0 0 15px #ff0000, 0 0 30px #ff0000;
+      margin-bottom: 30px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    .info {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 30px;
+      border-radius: 15px;
+      margin: 20px 0;
+      font-size: 1.8rem;
+      line-height: 1.6;
+      border: 2px solid #ff4500;
+    }
+
+    .highlight {
+      color: #ff4500;
+      font-weight: bold;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 1.2rem;
+      color: #aaa;
+    }
+
+    .pumpkin {
+      font-size: 3rem;
+      margin: 20px 0;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+      .info {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="pumpkin">🎃</div>
+    <h1>Halloween na Casa da Thaise!</h1>
+    <div class="info">
+      <p>Prepare-se para uma noite <span class="highlight">assustadoramente divertida</span>!</p>
+      <p><strong>Data:</strong> Sábado, 1º de novembro de 2025</p>
+      <p><strong>Hora:</strong> <span class="highlight">19h30</span></p>
+      <p><strong>Local:</strong> Casa da Thaise</p>
+      <p><strong>Valor do ingresso:</strong> <span class="highlight">R$ 30,00</span></p>
+      <p>Venha fantasiado(a)! Prêmio para a melhor fantasia 👻</p>
+    </div>
+    <div class="footer">
+      Confirme sua presença com a Thaise!<br>
+      Não se atrase... os fantasmas não esperam! 😱
+    </div>
+    <div class="pumpkin">🕷️🕸️💀</div>
+  </div>
+</body>
+</html>
